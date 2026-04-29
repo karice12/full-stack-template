@@ -1,0 +1,14 @@
+.vscode
+node_modules/
+build/
+dist/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.ruff_cache/
+.env
+.env.prod
+.env.dev
+.env.test
+*.log
